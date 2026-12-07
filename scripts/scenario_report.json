@@ -1,0 +1,23 @@
+{
+  "db": "/workspace/backend/runtime/workbench.sqlite3",
+  "failures": [],
+  "final_plan4_status": "实施中",
+  "current_enterable": [
+    "N-1",
+    "N-2",
+    "S-A"
+  ],
+  "current_blocked": [
+    "S-B"
+  ],
+  "receipt_ids": [
+    "RCPT-N-20261008",
+    "RCPT-20261207193218-baf1"
+  ],
+  "corrections": [
+    "CORR-20261207193218-0222"
+  ],
+  "claims": [
+    "CLM-20261207193218-79df"
+  ]
+}

@@ -29,3 +29,6 @@ class EntryPayload(BaseModel):
 class ActionPayload(BaseModel):
     action: str
     remark: str | None = None
+    # 动作附带的业务参数（如班组、更正长度、区段、凭据编号）；
+    # 通用骨架不解释这些参数，由各领域服务按动作自行核验。
+    values: dict[str, Any] = Field(default_factory=dict)
